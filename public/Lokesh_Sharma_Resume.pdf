@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 4895 >> stream
+0.086 0.165 0.290 rg 36 735 523 72 re f
+BT /F2 20 Tf 1.000 1.000 1.000 rg 52 783 Td (LOKESH SHARMA) Tj ET
+BT /F1 9.5 Tf 0.820 0.890 0.980 rg 52 766 Td (NODE.JS BACKEND DEVELOPER | NESTJS | TYPESCRIPT | REACT.JS) Tj ET
+BT /F1 9 Tf 0.820 0.890 0.980 rg 52 750 Td (Jind, Haryana, India  |  +91 9817502133  |  lokeshsharma0915@gmail.com) Tj ET
+BT /F2 11 Tf 0.086 0.165 0.290 rg 40 712 Td (PROFESSIONAL SUMMARY) Tj ET
+0.80 0.84 0.90 RG 0.7 w 40 708 m 555 708 l S
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 40 694 Td (Backend & Full Stack Developer with 2+ years of professional experience building web applications, RESTful APIs and) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 40 681 Td (database-driven systems. Skilled in TypeScript, JavaScript, Node.js, NestJS, React.js and Next.js, with hands-on) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 40 668 Td (experience in authentication, payment and third-party API integrations, database management, AWS S3 and deployment.) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 40 655 Td (Experienced across travel, healthcare, EdTech and business platforms.) Tj ET
+BT /F2 11 Tf 0.086 0.165 0.290 rg 40 636 Td (TECHNICAL SKILLS) Tj ET
+0.80 0.84 0.90 RG 0.7 w 40 632 m 555 632 l S
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 618 Td (Programming) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 618 Td (JavaScript, TypeScript, PHP) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 604 Td (Backend) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 604 Td (Node.js, NestJS, Laravel, REST API development) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 590 Td (Frontend) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 590 Td (React.js, Next.js, HTML, CSS) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 576 Td (Databases) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 576 Td (MongoDB, MySQL, PostgreSQL) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 562 Td (Cloud & DevOps) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 562 Td (AWS S3, Docker, PM2) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 548 Td (Tools) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 548 Td (Git, GitHub, Postman) Tj ET
+BT /F2 9.2 Tf 0.100 0.140 0.200 rg 44 534 Td (Integrations) Tj ET
+BT /F1 9.2 Tf 0.150 0.190 0.240 rg 150 534 Td (Authentication, payment gateways, third-party APIs, push notifications) Tj ET
+BT /F2 11 Tf 0.086 0.165 0.290 rg 40 514 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.80 0.84 0.90 RG 0.7 w 40 510 m 555 510 l S
+BT /F2 10 Tf 0.100 0.250 0.450 rg 40 496 Td (Delaine Technologies Pvt. Ltd. | Web & Backend Developer) Tj ET
+BT /F1 8.8 Tf 0.400 0.450 0.520 rg 40 483 Td (Hisar, Haryana | February 2024 - Present) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 469 Td (- Build and maintain production web applications, backend services and RESTful APIs using TypeScript, Node.js and NestJS.) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 456.5 Td (- Develop frontend features with React.js and Next.js and integrate them with backend APIs.) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 444.0 Td (- Design and manage MongoDB schemas, queries and data workflows; implement authentication and role-based authorization.) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 431.5 Td (- Integrate payment gateways, third-party APIs and push notifications; build admin panels for users, bookings,) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 419.0 Td (  transactions and application data.) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 406.5 Td (- Use AWS S3 for media storage and support deployment/server processes with AWS, Docker and PM2; use GitHub and) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 394.0 Td (  Postman for version control and API testing.) Tj ET
+BT /F1 9 Tf 0.150 0.190 0.240 rg 44 381.5 Td (- Troubleshoot backend, database, deployment and production issues.) Tj ET
+BT /F2 11 Tf 0.086 0.165 0.290 rg 40 363.0 Td (SELECTED PROJECTS) Tj ET
+0.80 0.84 0.90 RG 0.7 w 40 359.0 m 555 359.0 l S
+BT /F2 9.3 Tf 0.100 0.140 0.200 rg 40 345.0 Td (FastBooking.ae | Web & App - Travel booking platform) Tj ET
+BT /F1 9 Tf 0.250 0.300 0.360 rg 40 333.0 Td (Flight and hotel search, bookings, payments and refund workflows.) Tj ET
+BT /F2 9.3 Tf 0.100 0.140 0.200 rg 40 318.0 Td (Sander Aesthetics | Web & App - Healthcare / aesthetics platform) Tj ET
+BT /F1 9 Tf 0.250 0.300 0.360 rg 40 306.0 Td (Treatment booking and e-commerce platform.) Tj ET
+BT /F2 9.3 Tf 0.100 0.140 0.200 rg 40 291.0 Td (Savr+ | Web & App - Business platform) Tj ET
+BT /F1 9 Tf 0.250 0.300 0.360 rg 40 279.0 Td (Platform with user and business workflows.) Tj ET
+BT /F2 9.3 Tf 0.100 0.140 0.200 rg 40 264.0 Td (NirmanX | Web - EdTech / STEM learning platform) Tj ET
+BT /F1 9 Tf 0.250 0.300 0.360 rg 40 252.0 Td (Platform for students, teachers and institutions \(Classes 6-12\).) Tj ET
+BT /F2 9.3 Tf 0.100 0.140 0.200 rg 40 237.0 Td (VEDGURU | App - Astrology and spiritual services platform) Tj ET
+BT /F1 9 Tf 0.250 0.300 0.360 rg 40 225.0 Td (Kundli, puja and related services.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+5343
+%%EOF
