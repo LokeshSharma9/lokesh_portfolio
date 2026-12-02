@@ -3,6 +3,16 @@ import { useInView, useReducedMotion } from 'motion/react';
 import { CodeXml, Gauge, UsersRound, Zap } from 'lucide-react';
 import { achievements } from '../../data/profile';
 const icons = [CodeXml, Gauge, UsersRound, Zap];
+function formatValue(value: number, progress: number, prefix?: string) {
+  const decimals = Number.isInteger(value)
+    ? 0
+    : (String(value).split('.')[1]?.length ?? 1);
+  const current = Math.max(prefix ? 5 : 0, value * progress);
+  return decimals === 0
+    ? String(Math.round(current))
+    : current.toFixed(decimals);
+}
+
 export default function Achievements() {
   const ref = useRef<HTMLElement>(null);
   const visible = useInView(ref, { once: true });
@@ -40,7 +50,7 @@ export default function Achievements() {
               </span>
               <span aria-hidden="true">
                 {prefix}
-                {Math.max(prefix ? 5 : 0, Math.round(value * progress))}
+                {formatValue(value, progress, prefix)}
                 {suffix}
               </span>
             </strong>

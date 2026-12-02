@@ -13,6 +13,12 @@ import { AnimatePresence, motion } from 'motion/react';
 import Lenis from 'lenis';
 import { navigation, profile } from '../../data/profile';
 
+function syncThemeColor(theme: string) {
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute('content', theme === 'light' ? '#f3f9f6' : '#070b0a');
+}
+
 export function Brand() {
   return (
     <>
@@ -31,7 +37,9 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState('dark');
   useEffect(() => {
-    setTheme(document.documentElement.dataset.theme || 'dark');
+    const current = document.documentElement.dataset.theme || 'dark';
+    setTheme(current);
+    syncThemeColor(current);
   }, []);
   useEffect(() => {
     const progressBar = CSS.supports('animation-timeline: scroll()')
@@ -148,6 +156,7 @@ export function Header() {
     const next = theme === 'dark' ? 'light' : 'dark';
     setTheme(next);
     document.documentElement.dataset.theme = next;
+    syncThemeColor(next);
     try {
       localStorage.setItem('portfolio-theme', next);
     } catch {

@@ -36,4 +36,4 @@ export function useSeo(title: string, description: string, path: string) {
 
 export const homeTitle = 'Lokesh Sharma — Node.js Backend Developer';
 export const homeDescription =
-  'Lokesh Sharma is a Backend & Full Stack Developer with 2+ years of experience building Node.js, NestJS, TypeScript, React.js, Next.js and MongoDB systems.';
+  'Lokesh Sharma is a Backend & Full Stack Developer with 2.5+ years of experience building Node.js, NestJS, TypeScript, React.js, Next.js and MongoDB systems.';

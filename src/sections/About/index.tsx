@@ -35,7 +35,7 @@ export default function About() {
         <div className="about-copy">
           <p>
             I’m a Backend &amp; Full Stack Developer at Delaine Technologies Pvt.
-            Ltd. with 2+ years of professional experience building web
+            Ltd. with 2.5+ years of professional experience building web
             applications, RESTful APIs and database-driven systems.
           </p>
           <p>

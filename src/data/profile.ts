@@ -12,7 +12,7 @@ export const profile = {
     'REST API & Database Architect',
   ],
   description:
-    'Backend & Full Stack Developer with 2+ years of professional experience building web applications, RESTful APIs and database-driven systems across travel, healthcare, EdTech and business platforms.',
+    'Backend & Full Stack Developer with 2.5+ years of professional experience building web applications, RESTful APIs and database-driven systems across travel, healthcare, EdTech and business platforms.',
   resume: '/Lokesh_Sharma_Resume.pdf',
   email: 'lokeshsharma0915@gmail.com',
   linkedin: '',
@@ -38,7 +38,7 @@ export interface Achievement {
 
 export const achievements: Achievement[] = [
   {
-    value: 2,
+    value: 2.5,
     suffix: '+',
     label: 'Years of experience',
     context: 'Backend & Full Stack web applications',

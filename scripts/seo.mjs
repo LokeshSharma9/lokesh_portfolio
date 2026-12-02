@@ -38,7 +38,7 @@ const escape = (value) =>
     .replaceAll('>', '&gt;');
 const title = 'Lokesh Sharma — Node.js Backend Developer';
 const description =
-  'Lokesh Sharma is a Backend & Full Stack Developer with 2+ years of experience building Node.js, NestJS, TypeScript, React.js, Next.js and MongoDB systems.';
+  'Lokesh Sharma is a Backend & Full Stack Developer with 2.5+ years of experience building Node.js, NestJS, TypeScript, React.js, Next.js and MongoDB systems.';
 
 function render(pageTitle, summary, path, home = false) {
   const url = site ? new URL(path, site).href : null;

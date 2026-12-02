@@ -119,8 +119,8 @@ export default function Hero() {
           <img
             src="/portrait.png"
             alt="Lokesh Sharma wearing a black suit, white shirt, tie, and glasses"
-            width="612"
-            height="816"
+            width="775"
+            height="947"
             fetchPriority="high"
           />
         </div>
